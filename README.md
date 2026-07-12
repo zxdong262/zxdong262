@@ -2,7 +2,7 @@
 
 ## 🚀 About Me
 
-I'm a developer focused on building software. contact me: zxdong@gmail.com
+Maintaining [electerm](https://electerm.org). contact me: zxdong@gmail.com
 
 ## 📊 GitHub Stats
 
