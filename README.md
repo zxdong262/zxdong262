@@ -4,6 +4,8 @@
 
 Maintaining [electerm](https://electerm.org). contact me: zxdong@gmail.com
 
+[![GitHub Roast score card](https://ghfind.com/api/card/mini/zxdong262)](https://ghfind.com/u/zxdong262?ref=badge)
+
 ## 📊 GitHub Stats
 
 [![](https://raw.githubusercontent.com/zxdong262/profile/master/profile-summary-card-output/vue/0-profile-details.svg)](https://github.com/zxdong262)
