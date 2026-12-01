@@ -2,7 +2,7 @@
 
 ## 🚀 About Me
 
-Maintaining [electerm](https://electerm.org). contact me: zxdong@gmail.com
+Author of [electerm](https://electerm.org). contact me: zxdong@gmail.com
 
 [![GitHub Roast](https://ghfind.com/api/card/zxdong262?theme=light)](https://ghfind.com/u/zxdong262?ref=badge)
 
